@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Index";
+}
+
+        <h1> EL MEJOR AHORCADO, supuestamente.</h1>
+        @foreach(Usuario Jugador in ViewBag.ListaJugadores){
+            <h1>@Jugador.nombre</h1>
+            <h1>@Jugador.intentos</h1>
+        }
+    <form action='@Url.Action("Comenzar", "Home")' method="POST" enctype="multipart/form-data">
+        Ingresa tu Nombre : <input type="nombre" name="username">
+        Ingresa la dificultad : <input type="number" name="dificultad">
+        <input type="submit" name="EMPEZAR!">
+    </form>
+
+
+
+

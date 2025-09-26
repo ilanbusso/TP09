@@ -1,0 +1,37 @@
+
+
+
+
+@{
+    ViewData["Title"] = "Juego";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+    <h1></h1>
+    <div>
+        <h2>Palabra:</h2>
+        <h3 id="comoVa"></h3>
+    
+        <h3>Intentos: @ViewBag.intentos</h3>
+        <form id="formLetra" onsubmit="return compararLetra(this, '@ViewBag.Palabra', '@ViewBag.letras', '@ViewBag.intentos')">
+                Letra: <input type= "text" name= "letra" range= 1>
+                    <input type= "submit" name= "enviar">
+        </form>
+        <form id="formPalabra" onsubmit="return compararPalabra(this, '@ViewBag.Palabra')">
+                Palabra: <input type= "text" name= "Palabra">
+                        <input type= "submit" name= "enviar">
+        </form>
+
+        <h3>Letras ingresadas:</h3>
+        <h3 id="letrasIngresadas"></h3>
+</main>
+<script src="js/site.js"></script>
+</body>
+</html>
